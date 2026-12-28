@@ -10,7 +10,7 @@
 | 項目 | 内容 |
 |---|---|
 | 氏名 | 今村 舜（Shun Imamura） |
-| 連絡先 | imamura.cmpt_at_gmail.com（`@` を `_at_` に置換） |
+| 連絡先 | imashroom.mail@gmail.com |
 | Web | https://imashgit.github.io/ / https://linktr.ee/imashun |
 | GitHub | https://github.com/imashgit |
 | 技術記事/アウトプット | https://note.com/imashroom / https://zenn.dev/imashroom |
